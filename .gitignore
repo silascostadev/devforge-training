@@ -1,6 +1,6 @@
 .idea/
 .vscode/
-*.class/
+*.class
 __pycache__/
 .env
 
